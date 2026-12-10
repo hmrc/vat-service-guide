@@ -1,7 +1,3 @@
-# VAT (MTD) end-to-end service guide
-
-Updated 23 June 2026 (see [changelog](#changelog))
-***
 
 This guide explains how you can integrate your software with our APIs to submit VAT returns under Making Tax Digital for VAT. It shows how the APIs fit into various end-to-end user journeys. It is intended to help software developers, designers, product owners or business analysts understand how your software needs to interact with HMRC systems.
 
